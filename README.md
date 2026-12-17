@@ -1,6 +1,6 @@
-<a name="readme-top"></a>
+# PingwinLingo
 
-# Lingo - Interactive platform for language learning.
+uwaga w trakcie rozwoju!!
 
 ![Lingo - Interactive platform for language learning.](/.github/images/img_main.png "Lingo - Interactive platform for language learning.")
 
